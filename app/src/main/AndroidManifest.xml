@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="false"
+        android:label="Freeform Recents Fix"
+        android:supportsRtl="true">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="Show the Freeform action in Launcher3 Recents by bypassing its desktop-mode exclusion." />
+        <meta-data android:name="xposedminversion" android:value="82" />
+    </application>
+</manifest>
